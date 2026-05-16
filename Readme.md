@@ -1,11 +1,11 @@
-# 🛡️ Sentinel-X: Host-Based Intrusion Detection System (HIDS)
+# 🛡️ Sentinel-X: Endpoint Detection & Response [EDR]
 
 ![Python](https://img.shields.io/badge/Python-3.8%2B-blue)
 ![FastAPI](https://img.shields.io/badge/FastAPI-0.100%2B-009688)
 ![Streamlit](https://img.shields.io/badge/Streamlit-1.25%2B-FF4B4B)
 ![SQLite](https://img.shields.io/badge/SQLite-Database-003B57)
 
-**Sentinel-X** is a lightweight, distributed Host Intrusion Detection System (HIDS) designed to provide real-time endpoint visibility and active threat mitigation. Built entirely in Python, it bridges the gap between local system auditing and centralized security operations.
+**Sentinel-X** is a lightweight, distributed Endpoint Detection & Response [EDR] designed to provide real-time endpoint visibility and active threat mitigation. Built entirely in Python, it bridges the gap between local system auditing and centralized security operations.
 
 ## 📖 Table of Contents
 - [Architecture & Tech Stack](#-architecture--tech-stack)
